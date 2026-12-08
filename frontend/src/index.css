@@ -1,0 +1,27 @@
+
+/* Remove margens e espaçamentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configura a página */
+html,
+body {
+    width: 100%;
+    min-width: 320px;
+    min-height: 100%;
+}
+
+/* Configura a aplicação React */
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Configurações gerais */
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}

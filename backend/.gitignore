@@ -1,0 +1,13 @@
+# Arquivos com informações privadas
+backend/.env
+
+# Dependências do Node.js
+backend/node_modules/
+frontend/node_modules/
+
+# Arquivos gerados pelo React
+frontend/dist/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
